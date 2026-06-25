@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nombre": "Notebook Lenovo",
+    "precio": 450000,
+    "categoria": "Computadores",
+    "stock": 10,
+    "imagen": "img/notebook.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Mouse Logitech",
+    "precio": 15000,
+    "categoria": "Accesorios",
+    "stock": 25,
+    "imagen": "img/mouse.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Monitor Samsung",
+    "precio": 180000,
+    "categoria": "Monitores",
+    "stock": 8,
+    "imagen": "img/monitor.jpg"
+  }
+]
